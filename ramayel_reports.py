@@ -169,4 +169,5 @@ def reports_menu():
             print("Invalid choice. Please choose from 1 to 5.")
 
 
-reports_menu()
+if __name__ == "__main__":
+    reports_menu()
