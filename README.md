@@ -79,6 +79,6 @@ Advanced Concepts Used
 Searching and Sorting
 - ramayel_reports.py - search_event() searches for an event by name.
 - ramayel_reports.py - sort_events() sorts events by name.
-Tuples
 
+Tuples
 - Shamma_budget.py - budget_management() stores each expense as a tuple containing the expense name and amount.
