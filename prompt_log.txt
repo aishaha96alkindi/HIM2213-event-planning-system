@@ -1,60 +1,29 @@
-Prompt 1:
-Create a simple Python Event Management module using concepts we studied, including lists, dictionaries, functions, loops, try/except and a text file.
+Prompt 1: How can we organize the event management part using the Python concepts we studied?
+Result: We planned options to add, view, edit, delete, save and load events, then tested each option.
 
-Result:
-The AI created the Event Management code with functions to add, view, edit, delete, save and load events.
+Prompt 2: We did not study CSV. What simple method can we use to save event information?
+Result: We used a text file called events.txt because it was easier to understand and explain.
 
-Prompt 2:
-Change the Event Management code to use a .txt file instead of CSV because we did not study CSV.
+Prompt 3: What features should be included in reports and search?
+Result: We included searching for events, sorting events by name and viewing event reports.
 
-Result:
-The code was changed to save and load event information using events.txt.
+Prompt 4: How can we connect the five group members’ Python files into one application?
+Result: We created one main menu in main.py to connect all five sections.
 
-Prompt 3:
-Create the Reports and Search part for Ramayel using simple Python concepts.
+Prompt 5: Why does the guest management menu open automatically when the files are connected?
+Result: We moved the menu inside guest_menu() so it only opens when selected from main.py.
 
-Result:
-The AI created functions to search for events, sort events by name, view all events and display a simple event report.
+Prompt 6: How can we make task management work with the main menu?
+Result: We placed the task management code inside task_management() so it could be called from main.py.
 
-Prompt 4:
-Help us connect the five Python files into one program.
+Prompt 7: Why are we getting NameError: name 'datetime' is not defined?
+Result: We added from datetime import datetime and tested the program again.
 
-Result:
-The AI helped us create main.py with one main menu for Event Management, Guest Management, Budget Management, Task Management, and Reports and Search.
+Prompt 8: Why does the program crash when an incorrect date is entered?
+Result: We added error handling for invalid dates and tested the program again.
 
-Prompt 5:
-Fix the Guest Management file so it can work with main.py.
+Prompt 9: Which files need changes before connecting all parts together?
+Result: We checked the five files and made small changes to the menus and functions so they could work together.
 
-Result:
-The Guest Management menu was placed inside a function called guest_menu() so it would not run automatically when imported.
-
-Prompt 6:
-Fix the Task Management file so it can work with main.py.
-
-Result:
-The Task Management code was placed inside task_management() and the file was prepared to be imported into main.py.
-
-Prompt 7:
-Fix the error “NameError: name ‘datetime’ is not defined” in the Task Management section.
-
-Result:
-The code was fixed by adding:
-from datetime import datetime
-
-Prompt 8:
-Fix the error when the user enters an invalid date in Task Management.
-
-Result:
-Try and except were added around the date conversion so the program shows an error message instead of crashing.
-
-Prompt 9:
-Check which files needed changes before connecting them to main.py.
-
-Result:
-The files were checked. Aishah and Shamma’s files were already ready, while Fatima, Amal and Ramayel needed small changes so they could be imported correctly.
-
-Prompt 10:
-Help us test the full program using Google Colab and GitHub.
-
-Result:
-The project was opened from GitHub in Google Colab, main.py was run, and the different sections were tested. Errors found during testing were fixed.
+Prompt 10: How can we test our GitHub project in Google Colab?
+Result: We opened the project from GitHub in Google Colab, ran main.py, tested the menu options and fixed the errors we found. inside task_management() and the file was prepared to be imported into main.py.
