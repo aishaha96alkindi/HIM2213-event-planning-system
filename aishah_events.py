@@ -205,4 +205,5 @@ def event_menu():
             print("Invalid choice. Please choose from 1 to 6.")
 
 
-event_menu()
+if __name__ == "__main__":
+    event_menu()
