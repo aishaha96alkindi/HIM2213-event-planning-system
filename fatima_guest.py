@@ -56,39 +56,48 @@ def count_confirmed(guests):
 
 
 # Interactive menu: input() and while are the two approved additions.
-guests = []
-choice = ""
-while choice != "0":
-    print("\nGuest Management")
-    print("1. Add a guest")
-    print("2. View guests")
-    print("3. Update invitation status")
-    print("4. Delete a guest")
-    print("5. Count confirmed guests")
-    print("0. Exit")
-    choice = input("Choose an option: ").strip()
+def guest_menu():
+    guests = []
+    choice = ""
 
-    if choice == "1":
-        name = input("Guest name: ")
-        add_guest(guests, name)
+    while choice != "0":
+        print("\nGuest Management")
+        print("1. Add a guest")
+        print("2. View guests")
+        print("3. Update invitation status")
+        print("4. Delete a guest")
+        print("5. Count confirmed guests")
+        print("0. Exit")
 
-    if choice == "2":
-        show_guests(guests)
+        choice = input("Choose an option: ").strip()
 
-    if choice == "3":
-        name = input("Guest name: ")
-        status = input("Enter Accepted or Declined: ")
-        update_invitation(guests, name, status)
+        if choice == "1":
+            name = input("Guest name: ")
+            add_guest(guests, name)
 
-    if choice == "4":
-        name = input("Guest name: ")
-        delete_guest(guests, name)
+        if choice == "2":
+            show_guests(guests)
 
-    if choice == "5":
-        print("Confirmed guests:", count_confirmed(guests))
+        if choice == "3":
+            name = input("Guest name: ")
+            status = input("Enter Accepted or Declined: ")
+            update_invitation(guests, name, status)
 
-    if choice == "0":
-        print("Program closed.")
+        if choice == "4":
+            name = input("Guest name: ")
+            delete_guest(guests, name)
 
-    if choice not in ["0", "1", "2", "3", "4", "5"]:
-        print("Invalid option. Choose a number from 0 to 5.")
+        if choice == "5":
+            print("Confirmed guests:", count_confirmed(guests))
+
+        if choice == "0":
+            print("Program closed.")
+
+        if choice not in ["0", "1", "2", "3", "4", "5"]:
+            print("Invalid option. Choose a number from 0 to 5.")
+
+
+if __name__ == "__main__":
+    guest_menu()
+if __name__ == "__main__":
+    guest_menu()
